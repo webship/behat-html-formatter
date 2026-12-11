@@ -1,6 +1,7 @@
 {
   "name": "webship/behat-html-formatter",
   "description": "This will create a html formatter for Behat.",
+  "abandoned": true,
   "license": "MIT",
   "authors": [
     {

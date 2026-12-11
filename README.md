@@ -1,6 +1,8 @@
+> **No longer maintained.** This package is not developed any more. The last release is 1.0.3; existing installs on Behat 3 keep working (it does not load on Behat 4). Webship tests with [webship-js](https://github.com/webship/webship-js) (Playwright and Cucumber.js).
+
 ## BehatHtmlFormatterPlugin
 
-Behat 4 extension for generating HTML reports from your test results.
+Behat 3 extension for generating HTML reports from your test results.
 
 ## How?
 
